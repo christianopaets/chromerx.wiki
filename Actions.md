@@ -1,6 +1,6 @@
 ### Create actions
 
-```
+```ts
 import {Action} from 'chromerx';
 
 export namespace AuthActins {
